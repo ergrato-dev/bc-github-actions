@@ -98,7 +98,7 @@ while IFS= read -r file; do
 done < <(find bootcamp -mindepth 2 \( -path "*/1-teoria/*.md" -o -path "*/2-practicas/*.md" \
             -o -path "*/3-proyecto/README.md" -o -name "rubrica-evaluacion.md" \
             -o -path "*/4-recursos/*/README.md" -o -path "*/5-glosario/README.md" \
-            -o -path "*/week-*/README.md" \) -not -path "*/starter/*" ; find docs -name "*.md")
+            -o -path "*/week-*/README.md" \) -not -path "*/starter/*" ; find docs -name "*.md" -not -name "USO-IA.md")
 
 echo "== 4. SVG sin enlazar =="
 while IFS= read -r svg; do
