@@ -2,6 +2,12 @@
 
 ![Capa 09 del pipeline de tablero](../0-assets/03-tablero-capa-09.svg)
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Que los jobs de Python, de frontend y de imagen de `tablero` existan una sola vez, en tres

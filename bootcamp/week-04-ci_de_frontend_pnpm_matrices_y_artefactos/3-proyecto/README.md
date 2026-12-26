@@ -2,6 +2,12 @@
 
 ![Capa 04 del pipeline de tablero](../0-assets/03-tablero-capa-04.svg)
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Que el frontend de `tablero` tenga su propio CI: lint una vez, tests en las dos versiones LTS de
